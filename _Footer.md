@@ -1,0 +1,1 @@
+This wiki describes madnesswright 0.1.2 (tag v0.1.2) and was last updated on 2026-10-17. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/madnesswright/issues). Download: [madnesswright 0.1.2](https://github.com/m4bwav/madnesswright/releases/tag/v0.1.2).
