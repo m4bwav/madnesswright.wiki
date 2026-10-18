@@ -229,4 +229,4 @@ Then enable it in the game: main menu, the gear icon at the bottom left, select 
 
 ## Sharing on the Workshop
 
-There is no uploader inside the game (October 2026). The Modding Resources Master Doc lists two community uploaders: MPN-Workshop-Uploader and Soup-o-Stat's GUI Workshop Uploader. You run the upload with your own Steam account. Set "Required Items" on the Workshop page for every dependency.
+There is no uploader inside the game (October 2026). The Modding Resources Master Doc lists two community uploaders: MPN-Workshop-Uploader (now at github.com/placenamehereig/MPN-Workshop-Uploader; its content path must contain a dot, so name the folder like `MyMod.content`) and Soup-o-Stat's GUI Workshop Uploader. You run the upload with your own Steam account; both go through the Steam client you are logged into. For an upload a script or agent can run, `main` has [examples/WorkshopUpload](https://github.com/m4bwav/madnesswright/tree/main/examples/WorkshopUpload) (arguments, no prompts). Set "Required Items" on the Workshop page for every dependency.

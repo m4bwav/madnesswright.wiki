@@ -32,6 +32,15 @@ Since beta v2.19.a (2026-04-15) the game loads Harmony 2.4.2 assemblies named in
 
 The skill decompiles the user's own `Assembly-CSharp.dll` before naming any patch target, and quotes the file and line it found. Without a decompile it says the patch is a guess. The project file and an entry class to start from are in the skill's `references/harmony.md`.
 
+### Worked example
+
+[examples/SwapUnaware](https://github.com/m4bwav/madnesswright/tree/main/examples/SwapUnaware) (on `main` since 2026-10-18, after the 0.1.2 release) is a complete mod built this way: take control of any character (F5), make everyone else unaware (F6, F7), go back to your own body (F8). It has the net48 project, a pack script that finds the game and makes an install zip, and a table of the bugs each playtest found. Two lessons from it:
+
+- Guard the game's own follow-up code. Dying in a taken-over Playground spawn threw inside `KillMe`, because the game's death swap reads a squad the spawn did not have; a Harmony prefix handles that state.
+- Change AI state through the game's calls, not its fields. Clearing an NPC's target with `myKillTarget = null` left it in the target's claimant list, the AI claimed again, and the duplicate crashed the next swap in `AI_TargetClaimer.SetPriority`. Release targets with `AI_TargetClaimer.UnclaimMyTarget`, and release both controllers' claims before moving a controller, as `KillMe` does.
+
+It is on the Workshop as [Swap And Unaware](https://steamcommunity.com/sharedfiles/filedetails/?id=3822329165).
+
 ## What the log says
 
 The loader writes these lines; the first three are documented in `Mods/mods.log`, and for the last two the skill's references do not say which log carries them.
