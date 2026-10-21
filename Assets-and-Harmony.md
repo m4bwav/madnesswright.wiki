@@ -34,12 +34,14 @@ The skill decompiles the user's own `Assembly-CSharp.dll` before naming any patc
 
 ### Worked example
 
-[examples/SwapUnaware](https://github.com/m4bwav/madnesswright/tree/main/examples/SwapUnaware) (on `main` since 2026-10-18, after the 0.1.2 release) is a complete mod built this way: take control of any character (F5), make everyone else unaware (F6, F7), go back to your own body (F8). It has the net48 project, a pack script that finds the game and makes an install zip, and a table of the bugs each playtest found. Two lessons from it:
+[examples/SwapUnaware](https://github.com/m4bwav/madnesswright/tree/main/examples/SwapUnaware) is a complete mod built this way, now called Playground Director. Version 0.3.0 had four keys: take control of any character (F5), make everyone else unaware (F6, F7), go back to your own body (F8). Version 0.4.0 (2026-10-21) added clearing the room (F1), freezing everyone (F2), patrol squares (F3), idle animations (F4), guards (F9), an alert cycle (F10) and saved Playground scenes (F11), one component per feature so a failing one cannot stop the rest. It has the net48 project, a pack script that finds the game and makes an install zip, and a table of the bugs each playtest found. Lessons from it:
 
 - Guard the game's own follow-up code. Dying in a taken-over Playground spawn threw inside `KillMe`, because the game's death swap reads a squad the spawn did not have; a Harmony prefix handles that state.
 - Change AI state through the game's calls, not its fields. Clearing an NPC's target with `myKillTarget = null` left it in the target's claimant list, the AI claimed again, and the duplicate crashed the next swap in `AI_TargetClaimer.SetPriority`. Release targets with `AI_TargetClaimer.UnclaimMyTarget`, and release both controllers' claims before moving a controller, as `KillMe` does.
+- A key in the decompile is a clash only if the game reads it in play. Seven of the requested keys appeared in the game's code, all in the developer console, the `-devtools` test tools or the profile window; `decomp.py keys` marks those. Only CapsLock (autowalk) is live.
+- Keep a mod's own files out of `Mods/`: the loader reads every `.json` and `.txt` there as a card. The scene files go under the game's data folder in `PlaygroundDirector/Scenes`.
 
-It is on the Workshop as [Swap And Unaware](https://steamcommunity.com/sharedfiles/filedetails/?id=3822329165).
+The members it uses for freezing, removing, AI states, idle poses, patrols, blocking the attack click and saving scenes are listed in the skill's `references/game-recipes.md`. It is on the Workshop as [Playground Director (was Swap And Unaware)](https://steamcommunity.com/sharedfiles/filedetails/?id=3822329165).
 
 ## What the log says
 
