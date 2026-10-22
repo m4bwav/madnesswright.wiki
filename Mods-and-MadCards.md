@@ -23,7 +23,7 @@ A bare card in a `.json` file, or a list name the game does not know (`Character
 
 A `.txt` file is shorthand: cards one after another at the top level, each carrying its own `Type`. The game splits the file on balanced braces and straightens curly double quotes first. Here `Type` is case-sensitive, except `Event`, `Mission`, `Cutscene` and `Driver`, which match in any case.
 
-The Types the 0.1.1 references list: Addon, AddonGroup, Ammo, AnimationProfile, Animations, Armor, Campaign, Character, Chatter, Corpus, DoT, Dungeon, Execution, Explosion, Gang, Keycard, Loadout, Melee, Origin, Ranged, Skill, SkillGroup, Skin, SoundPack, Stage_Arena, Stage_Custom, Stage_Dungeon, Stage_Story, Swatch, Thrown, VisualStockpile, VoiceSet, Wardrobe, plus Event, Mission, Cutscene and Driver. `check-mod` also accepts `Stage_CAMPAIGN` in a `.txt` card and `Item` as a `.json` list name.
+The Types the references list (the same list since 0.1.1): Addon, AddonGroup, Ammo, AnimationProfile, Animations, Armor, Campaign, Character, Chatter, Corpus, DoT, Dungeon, Execution, Explosion, Gang, Keycard, Loadout, Melee, Origin, Ranged, Skill, SkillGroup, Skin, SoundPack, Stage_Arena, Stage_Custom, Stage_Dungeon, Stage_Story, Swatch, Thrown, VisualStockpile, VoiceSet, Wardrobe, plus Event, Mission, Cutscene and Driver. The loader and `check-mod` also accept `Stage_CAMPAIGN` in a `.txt` card and `Item` as a `.json` list name. Neither is in the official docs, so the references (since 0.1.2) advise the named stage types.
 
 The official docs show only a few field names; the full glossary is the community MadCard Maker app (MCM). The skill never invents one; a name it cannot confirm is marked "confirm in MCM".
 

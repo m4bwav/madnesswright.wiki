@@ -1,6 +1,6 @@
 `mpn.py` sits in `skills/madnesswright/scripts/`. It needs Python 3.9 or newer and nothing else. The skills run it as `python <madnesswright folder>/scripts/mpn.py`; the commands below are run from a scratch folder as `python mpn.py`.
 
-Every output on this page was printed by the `mpn.py` in the 0.1.1 release zip on Windows. The game folders it read were stand-ins built for the run. `steam/` holds an app manifest for app 488860 and nothing else of Steam. `game-data/` stands in for the game's LocalLow data folder. The mod folders are the repository's fixtures or small folders written for these pages. On Linux and macOS the paths in the output print with forward slashes.
+Every output on this page was printed by the `mpn.py` in the 0.1.7 release zip on Windows. The game folders it read were stand-ins built for the run. `steam/` holds an app manifest for app 488860 and nothing else of Steam. `game-data/` stands in for the game's LocalLow data folder. The mod folders are the repository's fixtures or small folders written for these pages. On Linux and macOS the paths in the output print with forward slashes.
 
 ## Options and exit codes
 

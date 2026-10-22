@@ -118,6 +118,13 @@ python mpn.py --data-dir game-data log --lines 3
     ],
     "applied_harmony": [
       "com.example.fasterreload"
+    ],
+    "cards": [
+      {
+        "kind": "FAILED",
+        "card": "Hank",
+        "type": "Character"
+      }
     ]
   },
   "player_log": {
@@ -142,7 +149,7 @@ python mpn.py --data-dir game-data log --lines 3
 
 Exit code 0.
 
-`loaded` comes from the `> (n) [LOCAL|WORKSHOP] <folder>` lines and `applied_harmony` from the `APPLIED HARMONY PATCH:` lines. A clean `check-mod` does not mean the game converted every card: `FAILED: Hank (Character)` above is the kind of line only the game can write.
+`loaded` comes from the `> (n) [LOCAL|WORKSHOP] <folder>` lines `applied_harmony` from the `APPLIED HARMONY PATCH:` lines, and `cards` (since 0.1.3) from the OVERRIDE and FAILED card lines. A clean `check-mod` does not mean the game converted every card: `FAILED: Hank (Character)` above is the kind of line only the game can write.
 
 With no logs at all:
 
