@@ -11,7 +11,7 @@ madnesswright ships as GitHub releases, one zip per tag, and as the repository i
 
 ## 0.1.7
 
-- The worked example, Playground Director 0.6.0 (`examples/SwapUnaware`): INSERT opens the Director menu, which lists every action with its key. Each feature registers its own lines, so a new one needs no new button code. Two new actions have no key: clear corpses (keeps squad, scripted, boss and essential bodies) and clear blood, bullet holes, casings and debris. It loads cleanly in the game; its playtest is pending.
+- The worked example, Playground Director 0.6.0 (renamed Director in 0.6.1, after this release, because it works in every game mode) (`examples/SwapUnaware`): INSERT opens the Director menu, which lists every action with its key. Each feature registers its own lines, so a new one needs no new button code. Two new actions have no key: clear corpses (keeps squad, scripted, boss and essential bodies) and clear blood, bullet holes, casings and debris. It loads cleanly in the game; its playtest is pending.
 - `madnesswright-modtools`: a game-recipes line on clearing corpses.
 
 ## 0.1.6
