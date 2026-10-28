@@ -1,13 +1,28 @@
-madnesswright ships as GitHub releases, one zip per tag, and as the repository itself for the Claude Code marketplace. There is no package registry. Release details read with `gh release view` on 2026-10-17, 2026-10-21 and 2026-10-22.
+madnesswright ships as GitHub releases, one zip per tag, and as the repository itself for the Claude Code marketplace. There is no package registry. Release details read with `gh release view` on 2026-10-17, 2026-10-21, 2026-10-22 and 2026-10-28.
 
 | Version | Released | Notes |
 |---|---|---|
+| 0.1.9 | 2026-10-28 22:51 UTC | tag `v0.1.9`, `madnesswright-0.1.9.zip` (121,552 bytes) |
+| 0.1.8 | 2026-10-23 00:42 UTC | tag `v0.1.8`, `madnesswright-0.1.8.zip` (108,641 bytes) |
 | 0.1.7 | 2026-10-22 15:58 UTC | tag `v0.1.7`, `madnesswright-0.1.7.zip` (104,458 bytes) |
 | 0.1.6 | 2026-10-22 15:11 UTC | tag `v0.1.6`, `madnesswright-0.1.6.zip` (104,180 bytes) |
 | 0.1.5 | 2026-10-21 23:47 UTC | tag `v0.1.5`, `madnesswright-0.1.5.zip` (102,176 bytes); includes 0.1.3 and 0.1.4, which were merged but never tagged |
 | 0.1.2 | 2026-10-18 02:14 UTC | tag `v0.1.2`, `madnesswright-0.1.2.zip` (88,282 bytes) |
 | 0.1.1 | 2026-10-18 01:54 UTC | the first release: tag `v0.1.1`, `madnesswright-0.1.1.zip` (87,898 bytes), 0 downloads when read |
 | 0.1.0 | never released | written and tested on 2026-10-17, then replaced by 0.1.1 the same day without a tag |
+
+## 0.1.9
+
+No script changed; the skills' references and the worked example did.
+
+- Director 0.7.5 to 0.11.0 (`examples/SwapUnaware`): teammates stay teammates after a scene load (0.7.5); two players with the game's local co-op (0.8.0); arena co-op for a pad player (0.9.0); a Keep my character and weapons box on the scene list (0.10.0); freeze fixes so a body a player drives is never frozen (0.10.1, 0.10.2); infinite ammo on a picked character with the backslash key and a Spawn a weapon list holding every weapon in the game (0.11.0). A C# harness checks the freeze, infinite ammo and weapon list logic in CI.
+- `examples/WorkshopUpload`: an update writes real change notes from a file.
+- `madnesswright-modtools`: game recipes for infinite ammo, the weapon catalog, spawning a weapon and two-step IMGUI lists; new lessons up to L-008.
+- CI runs the Linux checks on Ubuntu 24.04 (Ubuntu 26.04 has no Python 3.9).
+
+## 0.1.8
+
+- Director 0.6.1 to 0.7.4: renamed from Playground Director; scene loads reset weapons, items, bodies and blood. Played and published to the Workshop.
 
 ## 0.1.7
 
