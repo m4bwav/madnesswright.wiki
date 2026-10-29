@@ -1,7 +1,8 @@
-madnesswright ships as GitHub releases, one zip per tag, and as the repository itself for the Claude Code marketplace. There is no package registry. Release details read with `gh release view` on 2026-10-17, 2026-10-21, 2026-10-22 and 2026-10-28.
+madnesswright ships as GitHub releases, one zip per tag, and as the repository itself for the Claude Code marketplace. There is no package registry. Release details read with `gh release view` on 2026-10-17, 2026-10-21, 2026-10-22, 2026-10-28 and 2026-10-29.
 
 | Version | Released | Notes |
 |---|---|---|
+| 0.1.10 | 2026-10-29 | tag `v0.1.10`, `madnesswright-0.1.10.zip` (121,552 bytes) |
 | 0.1.9 | 2026-10-28 22:51 UTC | tag `v0.1.9`, `madnesswright-0.1.9.zip` (121,552 bytes) |
 | 0.1.8 | 2026-10-23 00:42 UTC | tag `v0.1.8`, `madnesswright-0.1.8.zip` (108,641 bytes) |
 | 0.1.7 | 2026-10-22 15:58 UTC | tag `v0.1.7`, `madnesswright-0.1.7.zip` (104,458 bytes) |
@@ -10,6 +11,12 @@ madnesswright ships as GitHub releases, one zip per tag, and as the repository i
 | 0.1.2 | 2026-10-18 02:14 UTC | tag `v0.1.2`, `madnesswright-0.1.2.zip` (88,282 bytes) |
 | 0.1.1 | 2026-10-18 01:54 UTC | the first release: tag `v0.1.1`, `madnesswright-0.1.1.zip` (87,898 bytes), 0 downloads when read |
 | 0.1.0 | never released | written and tested on 2026-10-17, then replaced by 0.1.1 the same day without a tag |
+
+## 0.1.10
+
+No script or skill changed; the worked example did.
+
+- Director 0.12.0 (`examples/SwapUnaware`): ] puts the game's own boss health bar on the character under the mouse, a Build a wave window in the INSERT menu spawns enemies with a set weapon, ammo and boss bar each, and [ turns a character from enemy to ally or back. The Workshop title is now plain "Director". Checked by the C# harness, not yet played.
 
 ## 0.1.9
 
