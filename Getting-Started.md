@@ -26,10 +26,10 @@ Not tested for these pages: this install from GitHub. The maintainer's trigger t
 Each release carries a zip of the three skill folders plus README, LICENSE and SECURITY.md. It holds no `.claude-plugin` folder, so it cannot be added as a marketplace; link its folders instead. With the GitHub CLI:
 
 ```sh
-gh release download v0.1.11 -R m4bwav/madnesswright
+gh release download v0.1.12 -R m4bwav/madnesswright
 ```
 
-That gives `madnesswright-0.1.11.zip` (121,552 bytes, SHA-256 `ad79180c18f303e36b1be4fca4e106790b27e2dfda037261d9bfbac2883c6366`). Unzip it somewhere stable and link or copy each folder under `skills/` into your agent's skills folder: `~/.claude/skills`, `~/.agents/skills`, `~/.copilot/skills` or `.cursor/skills`. Keep the three folders side by side. `madnesswright-scenes` and `madnesswright-modtools` call the helper by the relative path `../madnesswright/scripts/mpn.py`.
+That gives `madnesswright-0.1.12.zip` (121,552 bytes, SHA-256 `f4132004cf25568de281713bbe580714d4ee456674b5a8b6091febbbde453bbc`). Unzip it somewhere stable and link or copy each folder under `skills/` into your agent's skills folder: `~/.claude/skills`, `~/.agents/skills`, `~/.copilot/skills` or `.cursor/skills`. Keep the three folders side by side. `madnesswright-scenes` and `madnesswright-modtools` call the helper by the relative path `../madnesswright/scripts/mpn.py`.
 
 Not tested for these pages: linking the folders into each agent. The zip's contents and its `mpn.py` were checked; every output on this wiki comes from that copy.
 

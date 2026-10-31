@@ -43,7 +43,7 @@ The skill decompiles the user's own `Assembly-CSharp.dll` before naming any patc
 - Let features register themselves. In 0.6.0 each feature adds its own menu lines, and a line with a key presses that key for one frame, so a new feature needs no new button code.
 - Keep a mod's own files out of `Mods/`: the loader reads every `.json` and `.txt` there as a card. The scene files go under the game's data folder in `PlaygroundDirector/Scenes`.
 
-The members it uses for freezing, removing, AI states, idle poses, patrols, blocking the attack click and saving scenes are listed in the skill's `references/game-recipes.md`. It is on the Workshop as [Director (was Playground Director)](https://steamcommunity.com/sharedfiles/filedetails/?id=3822329165), updated there to 0.6.1 on 2026-10-22. The [example's README](https://github.com/m4bwav/madnesswright/tree/main/examples/SwapUnaware) has the full key table and what each playtest found.
+The members it uses for freezing, removing, AI states, idle poses, patrols, blocking the attack click and saving scenes are listed in the skill's `references/game-recipes.md`. It is on the Workshop as [Director (was Playground Director)](https://steamcommunity.com/sharedfiles/filedetails/?id=3822329165), updated there to 0.15.0 on 2026-10-31 (UTC). The [example's README](https://github.com/m4bwav/madnesswright/tree/main/examples/SwapUnaware) has the full key table and what each playtest found.
 
 ## What the log says
 
