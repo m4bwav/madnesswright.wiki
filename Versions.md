@@ -1,7 +1,8 @@
-madnesswright ships as GitHub releases, one zip per tag, and as the repository itself for the Claude Code marketplace. There is no package registry. Release details read with `gh release view` on 2026-10-17, 2026-10-21, 2026-10-22, 2026-10-28 and 2026-10-29.
+madnesswright ships as GitHub releases, one zip per tag, and as the repository itself for the Claude Code marketplace. There is no package registry. Release details read with `gh release view` on 2026-10-17, 2026-10-21, 2026-10-22, 2026-10-28, 2026-10-29 and 2026-10-30.
 
 | Version | Released | Notes |
 |---|---|---|
+| 0.1.11 | 2026-10-31 00:20 UTC | tag `v0.1.11`, `madnesswright-0.1.11.zip` (121,552 bytes) |
 | 0.1.10 | 2026-10-29 | tag `v0.1.10`, `madnesswright-0.1.10.zip` (121,552 bytes) |
 | 0.1.9 | 2026-10-28 22:51 UTC | tag `v0.1.9`, `madnesswright-0.1.9.zip` (121,552 bytes) |
 | 0.1.8 | 2026-10-23 00:42 UTC | tag `v0.1.8`, `madnesswright-0.1.8.zip` (108,641 bytes) |
@@ -11,6 +12,13 @@ madnesswright ships as GitHub releases, one zip per tag, and as the repository i
 | 0.1.2 | 2026-10-18 02:14 UTC | tag `v0.1.2`, `madnesswright-0.1.2.zip` (88,282 bytes) |
 | 0.1.1 | 2026-10-18 01:54 UTC | the first release: tag `v0.1.1`, `madnesswright-0.1.1.zip` (87,898 bytes), 0 downloads when read |
 | 0.1.0 | never released | written and tested on 2026-10-17, then replaced by 0.1.1 the same day without a tag |
+
+## 0.1.11
+
+No script or skill changed; the worked example did.
+
+- Director 0.13.0 (`examples/SwapUnaware`): each wave enemy gets a 2nd weapon (dual wielded when the game allows the pair, else carried as a backup) and a throwable the AI throws by itself.
+- Director 0.14.0: Build a wave gains Max enemies alive at once (the next enemy comes in when one dies) and a Dual wielding off/on switch per enemy; wave files version 3. Played and passed on 2026-10-30.
 
 ## 0.1.10
 
