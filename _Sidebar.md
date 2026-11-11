@@ -23,3 +23,4 @@ Elsewhere
 - [README](https://github.com/m4bwav/madnesswright#readme)
 - [CHANGELOG](https://github.com/m4bwav/madnesswright/blob/main/CHANGELOG.md)
 - [Releases](https://github.com/m4bwav/madnesswright/releases)
+- [Works with](Works-with)
