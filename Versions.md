@@ -2,6 +2,7 @@ madnesswright ships as GitHub releases, one zip per tag, and as the repository i
 
 | Version | Released | Notes |
 |---|---|---|
+| 1.0.0 | 2026-11-15 03:37 UTC | tag `v1.0.0`, `madnesswright-1.0.0.zip` (170727 bytes); first stable release. 0.1.13 to 0.1.39 shipped as tags in between; their notes are in the repository's CHANGELOG.md. What is still unverified in game is listed in the README section "What 1.0 means" |
 | 0.1.12 | 2026-10-31 02:52 UTC | tag `v0.1.12`, `madnesswright-0.1.12.zip` (121,552 bytes) |
 | 0.1.11 | 2026-10-31 00:20 UTC | tag `v0.1.11`, `madnesswright-0.1.11.zip` (121,552 bytes) |
 | 0.1.10 | 2026-10-29 | tag `v0.1.10`, `madnesswright-0.1.10.zip` (121,552 bytes) |
