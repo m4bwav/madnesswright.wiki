@@ -1,5 +1,11 @@
 The agent cannot see the game. What it can read is `mpn.py check-mod`, the game's own logs through `mpn.py log`, and what you report after playing. The order below is the one in the `madnesswright` skill's `references/troubleshooting.md`, from the loader of release build 25615280 (2026-10-17). Stop at the first fix.
 
+## Setup
+
+- **`'python' is not recognized`** (Windows) or **`python: command not found`**: see [Install Python](Install-Python). Typing `python` opening the Microsoft Store is a Windows shortcut, not Python.
+- **Unity offers to upgrade a SceneTools or ModTools project.** Cancel. Only 2019.2.6f1 builds bundles the game loads ([Install Unity](Install-Unity)).
+- **`'dotnet'` or `'ilspycmd'` is not recognized.** See [Install .NET and ILSpy](Install-DotNet), then open a new terminal.
+
 ## A mod that does not show or does nothing
 
 1. Wrong build. `log` shows `"mods_allowed": false`, because Player.log says `GAME INITIALIZED: Release v...`. The release build skips the loader, so nothing in Mods is read and no `mods.log` is written. Back up, switch to `releasebeta`, relaunch. The `-nomods` launch option also turns the loader off.

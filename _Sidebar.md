@@ -1,13 +1,19 @@
 [Home](Home)
 
-Using it
+Setup
 
 - [Getting started](Getting-Started)
+- [Install Python](Install-Python)
+- [Install Unity](Install-Unity)
+- [Install .NET and ILSpy](Install-DotNet)
+- [Troubleshooting](Troubleshooting)
+
+Using it
+
 - [Mods and MadCards](Mods-and-MadCards)
 - [Levels with SceneTools](Levels-with-SceneTools)
 - [Assets and Harmony](Assets-and-Harmony)
 - [The helper](The-Helper)
-- [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 
 The releases

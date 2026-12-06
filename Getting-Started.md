@@ -1,15 +1,17 @@
+New to this? Get what you need below, skipping any you already have, then install the skills.
+
 ## What you need
 
 - An agent that reads Agent Skills: Claude Code, Codex, Cursor or GitHub Copilot.
-- Python 3.9 or newer for `mpn.py`. It uses the standard library only. CI runs it on Python 3.9 and 3.14 on Linux, macOS and Windows.
+- Python 3.9 or newer for `mpn.py` ([Install Python](Install-Python)); skip if `python --version` prints 3.9 or later. It uses the standard library only. CI runs it on Python 3.9 and 3.14 on Linux, macOS and Windows.
 - MADNESS: Project Nexus from Steam. The game is Windows only; on Linux and Steam Deck it runs through Proton.
-- For levels and new art: Unity 2019.2.6f1 exactly, and the developer's SceneTools or ModTools project from [github.com/MPN-Modders](https://github.com/MPN-Modders). Another Unity version upgrades the project, and its bundles will not load in the game.
-- For code mods: a .NET decompiler such as `ilspycmd`, and the .NET SDK to build a `net48` assembly.
+- For levels and new art: Unity 2019.2.6f1 exactly, and the developer's SceneTools or ModTools project from [github.com/MPN-Modders](https://github.com/MPN-Modders) ([Install Unity](Install-Unity)). Another Unity version upgrades the project, and its bundles will not load in the game.
+- For code mods: a .NET decompiler such as `ilspycmd`, and the .NET SDK to build a `net48` assembly ([Install .NET and ILSpy](Install-DotNet)).
 - For sharing: a community Workshop uploader (the Modding Resources Master Doc lists two).
 
-The skills install none of these. The agent asks before anything is installed, and it never handles your Steam login.
+The skills install none of these. The agent asks before anything is installed, and it never handles your Steam login. Stuck? See [Troubleshooting](Troubleshooting).
 
-## Install as a Claude Code plugin
+## Install as a plugin
 
 The repository is its own marketplace. In Claude Code:
 
