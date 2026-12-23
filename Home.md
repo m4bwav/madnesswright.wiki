@@ -20,6 +20,8 @@ Each skill names its siblings in its description, so a level request reaches `ma
 - Questions people ask: [FAQ](FAQ).
 - What each release changed: [Versions](Versions).
 - Working on the repository itself: [Development](Development).
+- [Command list: mpn.py](Command-List): every command of `mpn.py` 1.0.20 with its options, from the tool's own help.
+- [Command list: decomp.py](Command-List-Decomp): every command of `decomp.py` 1.0.20 with its options, from the tool's own help.
 
 Elsewhere: the [README](https://github.com/m4bwav/madnesswright#readme), the [CHANGELOG](https://github.com/m4bwav/madnesswright/blob/main/CHANGELOG.md), the [releases](https://github.com/m4bwav/madnesswright/releases) and the [issues](https://github.com/m4bwav/madnesswright/issues).
 

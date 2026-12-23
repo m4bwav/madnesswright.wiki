@@ -30,3 +30,5 @@ Elsewhere
 - [CHANGELOG](https://github.com/m4bwav/madnesswright/blob/main/CHANGELOG.md)
 - [Releases](https://github.com/m4bwav/madnesswright/releases)
 - [Works with](Works-with)
+- [Command list: mpn.py](Command-List)
+- [Command list: decomp.py](Command-List-Decomp)
